@@ -85,22 +85,7 @@ secondaryBackgroundColor = "#F5F5F5"
 textColor = "#000000"
 font = "sans serif"
 
-⚠️ Common Issues
-❌ 429 Quota Error (Gemini)
 
-You’ve hit the free tier limits → Switch to Groq API (recommended).
-
-❌ Model Decommissioned (Groq)
-
-If you see llama3-70b-8192 decommissioned, switch to:
-
-mixtral-8x7b-32768
-
-llama-3.1-70b-versatile
-
-llama-3.1-8b-instant
-
-Update your app.py or frontend config with the new model.
 
 📂 Project Structure
 rag_pdf_chatbot/
